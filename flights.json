@@ -1,0 +1,76 @@
+[
+  {
+    "id": "FL1001",
+    "maskapai": "Garuda Indonesia",
+    "asal": "Jakarta ",
+    "tujuan": "Bali ",
+    "tanggal": "2025-12-01",
+    "jam": "08:00",
+    "kelas_tersedia": [
+      "Economy"
+    ],
+    "harga_base": 1200000,
+    "kuota": {
+      "Economy": 50,
+      "Business": 10,
+      "First": 5
+    }
+  },
+  {
+    "id": "FL3241",
+    "maskapai": "Lion Air",
+    "asal": "Samarinda",
+    "tujuan": "Balikpapan",
+    "tanggal": "2025-12-12",
+    "jam": "09:00",
+    "kelas_tersedia": [
+      "Economy",
+      "Business",
+      "First"
+    ],
+    "harga_base": 700000,
+    "kuota": {
+      "Economy": 49,
+      "Business": 10,
+      "First": 4
+    }
+  },
+  {
+    "id": "FL1234",
+    "maskapai": "LionAir",
+    "asal": "Papua",
+    "tujuan": "Samarinda",
+    "tanggal": "2025-12-05",
+    "jam": "19:00",
+    "kelas_tersedia": [
+      "Economy",
+      "Business",
+      "First"
+    ],
+    "harga_base": 500000,
+    "kuota": {
+      "Economy": 20,
+      "Business": 10,
+      "First": 5
+    }
+  },
+  {
+    "id": "FL1234",
+    "maskapai": "BatikAir",
+    "asal": "Samarinda",
+    "tujuan": "Bali",
+    "tanggal": "2025-12-12",
+    "jam": "20:00",
+    "kelas_tersedia": [
+      "Economy",
+      "Business",
+      "First"
+    ],
+    "harga_base": 800000,
+    "kuota": {
+      "Economy": 10,
+      "Business": 5,
+      "First": 3
+    }
+  }
+]
